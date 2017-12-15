@@ -1,0 +1,19 @@
+Welcome to the GuqinAdoBP wiki!
+
+
+- 古琴优秀模因
+- 伯牙子期高山流水遇知音：[高山流水](https://baike.baidu.com/item/%E9%AB%98%E5%B1%B1%E6%B5%81%E6%B0%B4/5587)
+
+- 楚庄王重社稷砸爱琴“绕梁”：[四大名琴之绕梁](https://baike.baidu.com/item/%E7%BB%95%E6%A2%81)
+
+- 司马相如琴挑卓文君：[四大名琴之绿绮](https://baike.baidu.com/item/%E7%BB%BF%E7%BB%AE)
+
+- 蔡邕火里抢良材：[四大名琴之焦尾](https://baike.baidu.com/item/%E7%84%A6%E5%B0%BE%E7%90%B4/4622484?fromtitle=%E7%84%A6%E5%B0%BE&fromid=1474355)
+
+- 嵇康临刑弹广陵散：[广陵绝响](https://baike.baidu.com/item/广陵绝响/4641933?fr=aladdin)
+
+- 孔子被围陈蔡之间，弦歌不绝；
+
+- 《诗经·国风·郑风》琴瑟在御，莫不静好。
+
+
